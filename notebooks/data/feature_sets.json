@@ -1,0 +1,62 @@
+{
+  "v0": {
+    "features": [
+      "pctr",
+      "price",
+      "item_age_days",
+      "category",
+      "user_known",
+      "user_history_present",
+      "user_views_7d",
+      "user_logcat_views_7d",
+      "user_item_views_7d",
+      "user_logcat_view_share_7d",
+      "user_logcat_hours_since_view",
+      "user_logcat_median_view_price_7d",
+      "price_vs_user_logcat_median_7d",
+      "user_item_hours_since_view"
+    ],
+    "categorical": [
+      "category"
+    ],
+    "n_train": 3241272,
+    "n_test": 979632
+  },
+  "v1": {
+    "features": [
+      "pctr",
+      "price",
+      "item_age_days",
+      "category",
+      "user_known",
+      "user_history_present",
+      "user_views_7d",
+      "user_logcat_views_7d",
+      "user_item_views_7d",
+      "user_logcat_view_share_7d",
+      "user_logcat_hours_since_view",
+      "user_logcat_median_view_price_7d",
+      "price_vs_user_logcat_median_7d",
+      "user_item_hours_since_view",
+      "price_clip",
+      "item_age_days_clip",
+      "user_logcat_median_view_price_7d_clip",
+      "user_logcat_hours_since_view_clip",
+      "user_item_hours_since_view_clip",
+      "price_log",
+      "item_age_days_log",
+      "user_logcat_median_view_price_7d_log",
+      "rank_pctr",
+      "rank_price",
+      "rank_item_age_days",
+      "rank_price_vs_user_logcat_median_7d",
+      "flag_logcat_history_missing",
+      "flag_item_history_missing"
+    ],
+    "categorical": [
+      "category"
+    ],
+    "n_train": 3241272,
+    "n_test": 979632
+  }
+}
